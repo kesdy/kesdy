@@ -1,12 +1,12 @@
-<h1 align="center">Merhaba 👋 Ben K E S D Y</h1>
+<h1 align="center">Github adresime hoşgeldin dostum.Ben K E S D Y. </h1>
 
 <p align="center">
-  <b>[Unvanınız, örn. Yazılım Geliştirici / Öğrenci / Veri Meraklısı]</b><br>
+  <b>Yazılım ve Siber Güvenlik alanında işinize yarayabilecek toollar paylaşmayı tercih ediyorum. Bu benim kişisel tercihim. İstek olursa instagram sayfamdan iletişime geçebilirsiniz. </b><br>
   Kod yazmayı, öğrenmeyi ve üretmeyi seviyorum.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KULLANICI_ADI&label=Profil%20Görüntülenme&color=0e75b6&style=flat" alt="Profil görüntülenme" />
+  <img src="https://komarev.com/ghpvc/?username=kesdyy&label=Profil%20Görüntülenme&color=0e75b6&style=flat" alt="Profil görüntülenme" />
 </p>
 
 ---
@@ -39,12 +39,12 @@
 ## 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KULLANICI_ADI&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI_ADI&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kesdyy&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kesdyy&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=KULLANICI_ADI&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=kesdyy&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 📌 Öne Çıkan Projeler
