@@ -3,7 +3,6 @@
 <p align="center">
   <b>Yazılım ve siber güvenlik alanında işinize yarayabilecek araçlar (tool) paylaşmayı tercih ediyorum. Bu benim kişisel tercihim.</b><br>
   İstek ve önerileriniz için Instagram sayfamdan benimle iletişime geçebilirsiniz.<br>
-  Kod yazmayı, öğrenmeyi ve üretmeyi seviyorum.
 </p>
 
 <p align="center">
@@ -17,7 +16,6 @@
 - 🛡️ Yazılım ve **siber güvenlik** odaklı araçlar geliştiriyor ve paylaşıyorum
 - 🌱 Sürekli yeni şeyler öğrenmeye ve kendimi geliştirmeye çalışıyorum
 - 💬 Araç istekleri ve fikirler için Instagram üzerinden bana ulaşabilirsiniz
-- ⚡ Eğlenceli bilgi: **[kendinizle ilgili ilginç bir şey]**
 
 ## 🛠️ Teknolojiler ve Araçlar
 
@@ -61,5 +59,5 @@
 ---
 
 <p align="center">
-  <i>"Kod yazmak, düşünceleri hayata geçirmenin en güzel yollarından biridir."</i>
+  <i>"Per aspera ad astra. ~~ zorluklardan, yıldızlara. - Hiçbir yol çıkışsız değildir."</i>
 </p>
