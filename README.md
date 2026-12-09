@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=38&duration=3500&pause=1200&color=2F6B8A&center=true&vCenter=true&width=700&height=70&lines=Hi+there%2C+I%27m+K+E+S+D+Y;GitHub+adresime+ho%C5%9F+geldin+dostum+%F0%9F%91%8B" alt="Ben K E S D Y" />
+    <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=38&duration=3500&pause=1200&color=2F6B8A&center=true&vCenter=true&width=700&height=70&lines=Merhaba+ben%2C+I%27m+K+E+S+D+Y;GitHub+adresime+ho%C5%9F+geldin+dostum+%F0%9F%91%8B" alt="kesdy" />
 </p>
 
 <p align="center">
