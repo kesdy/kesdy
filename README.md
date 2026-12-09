@@ -1,21 +1,30 @@
-<h1 align="center">GitHub adresime hoş geldin dostum. Ben K E S D Y 👋</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=38&duration=3500&pause=1200&color=2F6B8A&center=true&vCenter=true&width=700&height=70&lines=Hi+there%2C+I%27m+K+E+S+D+Y;GitHub+adresime+ho%C5%9F+geldin+dostum+%F0%9F%91%8B" alt="Hi there, I'm K E S D Y" />
+</p>
 
 <p align="center">
   <b>Yazılım ve siber güvenlik alanında işinize yarayabilecek araçlar (tool) paylaşmayı tercih ediyorum. Bu benim kişisel tercihim.</b><br>
   İstek ve önerileriniz için Instagram sayfamdan benimle iletişime geçebilirsiniz.<br>
+  Kod yazmayı, öğrenmeyi ve üretmeyi seviyorum.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kesdyy&label=Profil%20Görüntülenme&color=0e75b6&style=flat" alt="Profil görüntülenme" />
+  <img src="https://count.getloli.com/@kesdyy?name=kesdyy&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profil görüntülenme" />
 </p>
 
 ---
 
 ## 🙋‍♂️ Hakkımda
 
+<details>
+<summary><b>Detaylar</b></summary>
+
 - 🛡️ Yazılım ve **siber güvenlik** odaklı araçlar geliştiriyor ve paylaşıyorum
 - 🌱 Sürekli yeni şeyler öğrenmeye ve kendimi geliştirmeye çalışıyorum
 - 💬 Araç istekleri ve fikirler için Instagram üzerinden bana ulaşabilirsiniz
+- ⚡ Eğlenceli bilgi: **[kendinizle ilgili ilginç bir şey]**
+
+</details>
 
 ## 🛠️ Teknolojiler ve Araçlar
 
@@ -53,11 +62,11 @@
 ## 📫 Benimle İletişime Geçin
 
 <p>
-  <a href="https://instagram.com/seksentilki"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://instagram.com/INSTAGRAM_KULLANICI_ADI"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Per aspera ad astra. ~~ zorluklardan, yıldızlara. - Hiçbir yol çıkışsız değildir."</i>
+  <i>"Kod yazmak, düşünceleri hayata geçirmenin en güzel yollarından biridir."</i>
 </p>
