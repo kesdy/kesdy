@@ -47,26 +47,10 @@
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kesdyy&theme=tokyonight" alt="Repo başına dil" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kesdyy&theme=tokyonight" alt="En çok commit atılan dil" />
-</p>
-
-<p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kesdyy&theme=tokyonight" alt="İstatistikler" />
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kesdyy&theme=tokyonight&utcOffset=3" alt="Verimli saatler" />
 </p>
 
-### 🏆 Başarımlar
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kesdyy&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophy" />
-</p>
-
-### 📈 Katkı Grafiği
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kesdyy&theme=tokyo-night&hide_border=true&area=true" alt="Katkı grafiği" />
-</p>
 
 ## 📌 Öne Çıkan Projeler
 
