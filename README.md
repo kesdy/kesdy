@@ -56,7 +56,7 @@
 
 | Proje | Açıklama | Teknolojiler |
 |-------|----------|--------------|
-| [Proje 1](https://github.com/kesdyy/proje-1) | Kısa açıklama | Python |
+| [Port Scanner](https://github.com/kesdy/port-scanner) | Kısa açıklama | Python |
 | [Proje 2](https://github.com/kesdyy/proje-2) | Kısa açıklama | Bash |
 | [Proje 3](https://github.com/kesdyy/proje-3) | Kısa açıklama | JavaScript |
 
