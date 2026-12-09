@@ -16,39 +16,84 @@
 
 ## 🙋‍♂️ Hakkımda
 
-<details>
-<summary><b>Detaylar</b></summary>
-
 - 🛡️ Yazılım ve **siber güvenlik** odaklı araçlar geliştiriyor ve paylaşıyorum
 - 🌱 Sürekli yeni şeyler öğrenmeye ve kendimi geliştirmeye çalışıyorum
 - 💬 Araç istekleri ve fikirler için Instagram üzerinden bana ulaşabilirsiniz
 - ⚡ Eğlenceli bilgi: **[kendinizle ilgili ilginç bir şey]**
 
-</details>
-
 ## 🛠️ Teknolojiler ve Araçlar
 
+### 💻 Programlama Dilleri
+
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,cs,java,kotlin,swift,dart,go,rust,ruby,php,r,lua,perl,haskell,scala,elixir,clojure,julia,ocaml,nim,zig,bash,powershell,matlab&perline=14" alt="Programlama dilleri" />
 </p>
+
+### 🌐 Web ve Framework
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,react,nextjs,vue,nuxt,angular,svelte,tailwind,bootstrap,nodejs,express,nestjs,flask,django,fastapi,spring,laravel,rails,flutter,graphql,wasm&perline=14" alt="Web ve framework" />
+</p>
+
+### 🗄️ Veritabanı ve Bulut
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,firebase,supabase,prisma,aws,azure,gcp,docker,kubernetes,nginx,apache,vercel,netlify,cloudflare&perline=14" alt="Veritabanı ve bulut" />
+</p>
+
+### 🐧 Sistem, Araçlar ve Donanım
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,arch,fedora,windows,git,github,gitlab,vim,neovim,vscode,idea,pycharm,androidstudio,cmake,gradle,npm,yarn,arduino,raspberrypi,postman,figma,discord&perline=14" alt="Sistem ve araçlar" />
+</p>
+
+### 🔐 Siber Güvenlik Araçları
+
+<p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hashcat-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/John%20the%20Ripper-B22222?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQLmap-006400?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Aircrack--ng-555555?style=for-the-badge" />
+</p>
+
+> 💡 Kullanmadığınız bir teknolojiyi eklemek/silmek için yukarıdaki `i=` listesinden adını çıkarmanız yeterli. Tüm ikonlar: [skillicons.dev](https://skillicons.dev)
 
 ## 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kesdyy&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=kesdyy&theme=tokyonight&hide_border=true" alt="Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kesdyy&theme=tokyonight" alt="Profil detayları" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kesdyy&theme=tokyonight" alt="Repo başına dil" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kesdyy&theme=tokyonight" alt="En çok commit atılan dil" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kesdyy&theme=tokyonight" alt="İstatistikler" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kesdyy&theme=tokyonight&utcOffset=3" alt="Verimli saatler" />
+</p>
+
+### 🏆 Başarımlar
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=kesdyy&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophy" />
+</p>
+
+### 📈 Katkı Grafiği
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kesdyy&theme=tokyo-night&hide_border=true&area=true" alt="Katkı grafiği" />
 </p>
 
 ## 📌 Öne Çıkan Projeler
@@ -68,5 +113,5 @@
 ---
 
 <p align="center">
-  <i>"Kod yazmak, düşünceleri hayata geçirmenin en güzel yollarından biridir."</i>
+  <i>"Per aspera ad astra ~~ zorluklardan, yıldızlara.. | Kazıdık tırnaklarla."</i>
 </p>
