@@ -1,7 +1,8 @@
-<h1 align="center">Github adresime hoşgeldin dostum.Ben K E S D Y. </h1>
+<h1 align="center">GitHub adresime hoş geldin dostum. Ben K E S D Y 👋</h1>
 
 <p align="center">
-  <b>Yazılım ve Siber Güvenlik alanında işinize yarayabilecek toollar paylaşmayı tercih ediyorum. Bu benim kişisel tercihim. İstek olursa instagram sayfamdan iletişime geçebilirsiniz. </b><br>
+  <b>Yazılım ve siber güvenlik alanında işinize yarayabilecek araçlar (tool) paylaşmayı tercih ediyorum. Bu benim kişisel tercihim.</b><br>
+  İstek ve önerileriniz için Instagram sayfamdan benimle iletişime geçebilirsiniz.<br>
   Kod yazmayı, öğrenmeyi ve üretmeyi seviyorum.
 </p>
 
@@ -13,28 +14,23 @@
 
 ## 🙋‍♂️ Hakkımda
 
-- 🔭 Şu anda **[proje adı]** üzerinde çalışıyorum
-- 🌱 Şu anda **[öğrendiğiniz teknoloji]** öğreniyorum
-- 👯 **[ilgi alanı]** projelerinde iş birliği yapmak isterim
-- 💬 Bana **[konu]** hakkında sorabilirsiniz
+- 🛡️ Yazılım ve **siber güvenlik** odaklı araçlar geliştiriyor ve paylaşıyorum
+- 🌱 Sürekli yeni şeyler öğrenmeye ve kendimi geliştirmeye çalışıyorum
+- 💬 Araç istekleri ve fikirler için Instagram üzerinden bana ulaşabilirsiniz
 - ⚡ Eğlenceli bilgi: **[kendinizle ilgili ilginç bir şey]**
 
 ## 🛠️ Teknolojiler ve Araçlar
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
-
-> Kullanmadıklarınızı silin, kendi teknolojilerinizi [shields.io](https://shields.io) veya [simpleicons.org](https://simpleicons.org) üzerinden ekleyin.
 
 ## 📊 GitHub İstatistiklerim
 
@@ -44,24 +40,21 @@
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kesdyy&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=kesdyy&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 📌 Öne Çıkan Projeler
 
 | Proje | Açıklama | Teknolojiler |
 |-------|----------|--------------|
-| [Proje 1](https://github.com/KULLANICI_ADI/proje-1) | Kısa açıklama | Python, Flask |
-| [Proje 2](https://github.com/KULLANICI_ADI/proje-2) | Kısa açıklama | React, Node.js |
-| [Proje 3](https://github.com/KULLANICI_ADI/proje-3) | Kısa açıklama | TypeScript |
+| [Proje 1](https://github.com/kesdyy/proje-1) | Kısa açıklama | Python |
+| [Proje 2](https://github.com/kesdyy/proje-2) | Kısa açıklama | Bash |
+| [Proje 3](https://github.com/kesdyy/proje-3) | Kısa açıklama | JavaScript |
 
 ## 📫 Benimle İletişime Geçin
 
 <p>
-  <a href="https://linkedin.com/in/KULLANICI_ADI"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:eposta@example.com"><img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://twitter.com/KULLANICI_ADI"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://KULLANICI_ADI.dev"><img src="https://img.shields.io/badge/Web%20Sitem-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://instagram.com/INSTAGRAM_KULLANICI_ADI"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 ---
