@@ -56,8 +56,6 @@
   <img src="https://skillicons.dev/icons?i=py,ruby,r,c,cpp,cs,nodejs,react,flutter,html,css,js,ts,lua,php,powershell,bash,linux,kali,arch,ubuntu,windows,sqlite,mongodb,postgres,wordpress,fastapi,flask,git,github,npm,discord,androidstudio,arduino,raspberrypi,postman&perline=13" alt="Teknolojiler" />
 </p>
 
-### 🔐 Siber Güvenlik Araçları
-
 <p align="center">
   <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
@@ -101,13 +99,31 @@
   </picture>
 </p>
 
-## 📌 Öne Çıkan Projeler
+## 📌 Sevdiğim Projelerim
 
-| Proje | Açıklama | Teknolojiler |
-|-------|----------|--------------|
-| [Port Scanner](https://github.com/kesdy/port-scanner) | Siber Güvenlik | Python |
-| [Discord Log](https://github.com/kesdy/discord-log-bot) | Yazılım | Node.js |
-| [Password Generator](https://github.com/kesdy/python-password-generator) | Şifre oluşturucu | Python |
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/kesdy/port-scanner"><img src="https://img.shields.io/badge/Port%20Scanner-4682B4?style=for-the-badge&logo=github&logoColor=white" alt="Port Scanner" /></a>
+    </td>
+    <td align="center"><sub>Siber Güvenlik</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/kesdy/discord-log-bot"><img src="https://img.shields.io/badge/Discord%20Log-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Log" /></a>
+    </td>
+    <td align="center"><sub>Yazılım</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/kesdy/python-password-generator"><img src="https://img.shields.io/badge/Password%20Generator-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Password Generator" /></a>
+    </td>
+    <td align="center"><sub>Şifre oluşturucu</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="assets/banner2.jpg" alt="Banner" width="100%" />
