@@ -15,9 +15,8 @@
 </p>
 
 <p align="center">
-  <b>Yazılım ve siber güvenlik alanında işinize yarayabilecek araçlar (tool) paylaşmayı tercih ediyorum. Bu benim kişisel tercihim.</b><br>
+  <b>Yazılım ve siber güvenlik alanında işinize yarayabilecek araçlar (tool) , arayüz ile hizmet sunmak ve bunları paylaşmayı tercih ediyorum. Bu benim kişisel tercihim.</b><br>
   İstek ve önerileriniz için Instagram sayfamdan benimle iletişime geçebilirsiniz.<br>
-  Kod yazmayı, öğrenmeyi ve üretmeyi seviyorum.
 </p>
 
 <p align="center">
@@ -88,18 +87,6 @@
 <p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kesdyy&theme=tokyonight" alt="İstatistikler" />
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kesdyy&theme=tokyonight&utcOffset=3" alt="Verimli saatler" />
-</p>
-
-### 🏆 Başarımlar
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kesdyy&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophy" />
-</p>
-
-### 📈 Katkı Grafiği
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kesdyy&theme=high-contrast&hide_border=true&area=true" alt="Katkı grafiği" />
 </p>
 
 <p align="center">
