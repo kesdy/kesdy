@@ -39,14 +39,26 @@
   </picture>
 </p>
 
-<h2 align="center">Ben Kimim?</h2> ## 
+<h2 align="center">Ben Kimim?</h2>
 
-| | |
-|---|---|
-| 🛡️ **Odak** | Yazılım ve siber güvenlik |
-| 🧰 **Paylaştıklarım** | Günlük işlerde ve projelerde işe yarayan araçlar (tool) |
-| 💬 **İletişim** | Araç istekleri ve fikirler için Instagram |
-| 🌐 **Diller** | 🇹🇷  🇬🇧  🇷🇺  🇦🇿 |
+<table align="center">
+  <tr>
+    <td>🛡️ <b>Odak</b></td>
+    <td>Yazılım ve siber güvenlik</td>
+  </tr>
+  <tr>
+    <td>🧰 <b>Paylaştıklarım</b></td>
+    <td>Günlük işlerde ve projelerde işe yarayan araçlar (tool)</td>
+  </tr>
+  <tr>
+    <td>💬 <b>İletişim</b></td>
+    <td>Araç istekleri ve fikirler için Instagram</td>
+  </tr>
+  <tr>
+    <td>🌐 <b>Diller</b></td>
+    <td>🇹🇷 &nbsp; 🇬🇧 &nbsp; 🇷🇺 &nbsp; 🇦🇿</td>
+  </tr>
+</table>
 
 <h2 align="center">Diller, Framework ve Araçlar</h2>
 
