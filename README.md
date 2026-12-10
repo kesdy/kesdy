@@ -42,7 +42,7 @@
 | 🛡️ **Odak** | Yazılım ve siber güvenlik |
 | 🧰 **Paylaştıklarım** | Günlük işlerde ve projelerde işe yarayan araçlar (tool) |
 | 💬 **İletişim** | Araç istekleri ve fikirler için Instagram |
-| 🌐 **Diller** | 🇹🇷 | 🇬🇧 | 🇷🇺 | 🇦🇿 |
+| 🌐 **Diller** | 🇹🇷  🇬🇧  🇷🇺  🇦🇿 |
 
 ## 🛠️ Teknolojiler ve Araçlar
 
