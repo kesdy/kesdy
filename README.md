@@ -1,4 +1,3 @@
-<!-- BANNER: kendi görselini koymak istersen aşağıdaki <img> satırının src kısmını değiştir (örn. assets/banner.png) -->
 <p align="center">
   <img src="assets/banner.jpg" alt="Banner" width="100%" />
 </p>
@@ -109,3 +108,7 @@
 | [Port Scanner](https://github.com/kesdy/port-scanner) | Siber Güvenlik | Python |
 | [Discord Log](https://github.com/kesdy/discord-log-bot) | Yazılım | Node.js |
 | [Password Generator](https://github.com/kesdy/python-password-generator) | Şifre oluşturucu | Python |
+
+<p align="center">
+  <img src="assets/banner2.jpg" alt="Banner" width="100%" />
+</p>
