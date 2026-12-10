@@ -103,5 +103,5 @@
 |-------|----------|--------------|
 | [Port Scanner](https://github.com/kesdy/port-scanner) | Siber Güvenlik | Python |
 | [Discord Log](https://github.com/kesdy/discord-log-bot) | Yazılım | Node.js |
-| [Password Generator](https://github.com/kesdy/python-password-generator) | Şifre oluşturucu | JavaScript |
+| [Password Generator](https://github.com/kesdy/python-password-generator) | Şifre oluşturucu | Python |
 
