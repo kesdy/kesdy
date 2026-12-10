@@ -39,7 +39,7 @@
   </picture>
 </p>
 
-## 🙋‍♂️ Hakkımda
+<h2 align="center">Ben Kimim?</h2> ## 
 
 | | |
 |---|---|
@@ -48,9 +48,7 @@
 | 💬 **İletişim** | Araç istekleri ve fikirler için Instagram |
 | 🌐 **Diller** | 🇹🇷  🇬🇧  🇷🇺  🇦🇿 |
 
-## 🛠️ Teknolojiler ve Araçlar
-
-### 💻 Diller, Framework ve Araçlar
+<h2 align="center">Diller, Framework ve Araçlar</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ruby,r,c,cpp,cs,nodejs,react,flutter,html,css,js,ts,lua,php,powershell,bash,linux,kali,arch,ubuntu,windows,sqlite,mongodb,postgres,wordpress,fastapi,flask,git,github,npm,discord,androidstudio,arduino,raspberrypi,postman&perline=13" alt="Teknolojiler" />
@@ -71,7 +69,7 @@
   </picture>
 </p>
 
-## 📊 GitHub İstatistiklerim
+<h2 align="center">📊 GitHub İstatistiklerim</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kesdyy&count_private=true&theme=tokyonight&hide_border=true" alt="Streak" />
@@ -99,7 +97,7 @@
   </picture>
 </p>
 
-## 📌 Sevdiğim Projelerim
+<h2 align="center">📌 Sevdiğim Projelerim</h2>
 
 <table align="center">
   <tr>
