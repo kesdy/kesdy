@@ -1,3 +1,8 @@
+<!-- BANNER: kendi görselini koymak istersen aşağıdaki <img> satırının src kısmını değiştir (örn. assets/banner.png) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2F6B8A&height=160&section=header" alt="Banner" width="100%" />
+</p>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=38&duration=3500&pause=1200&color=2F6B8A&center=true&vCenter=true&width=700&height=70&lines=Ben+K+E+S+D+Y;GitHub+adresime+ho%C5%9F+geldin+dostum" alt="kesdy" />
 </p>
@@ -104,4 +109,3 @@
 | [Port Scanner](https://github.com/kesdy/port-scanner) | Siber Güvenlik | Python |
 | [Discord Log](https://github.com/kesdy/discord-log-bot) | Yazılım | Node.js |
 | [Password Generator](https://github.com/kesdy/python-password-generator) | Şifre oluşturucu | Python |
-
