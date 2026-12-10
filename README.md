@@ -1,6 +1,6 @@
 <!-- BANNER: kendi görselini koymak istersen aşağıdaki <img> satırının src kısmını değiştir (örn. assets/banner.png) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2F6B8A&height=160&section=header" alt="Banner" width="100%" />
+  <img src="assets/banner.png" alt="Banner" width="100%" />
 </p>
 
 <p align="center">
